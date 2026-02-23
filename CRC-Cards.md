@@ -246,7 +246,7 @@
 </table>
 
 
-<h2>EventPoster</h2>
+<h2>QRCodeService</h2>
 <table border="1" cellpadding="8" cellspacing="0">
   <tr>
     <th>Responsibilities</th>
