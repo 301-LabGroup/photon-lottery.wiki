@@ -7,7 +7,7 @@
   </tr>
   <tr>
     <td>knows deviceID: String</td>
-    <td>DeviceAuthService</td>
+    <td></td>
   </tr>
   <tr>
     <td>knows userID: String</td>
