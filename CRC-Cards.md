@@ -1,7 +1,4 @@
 
-
-<h1>CRC Cards</h1>
-
 <h2>1. User (abstract class)</h2>
 <table border="1" cellpadding="8" cellspacing="0">
   <tr>
