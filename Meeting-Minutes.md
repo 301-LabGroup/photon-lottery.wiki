@@ -11,3 +11,7 @@
 **March Meeting Notes:**
 
 [Mar 4, 2025.pdf](https://github.com/user-attachments/files/25771928/Mar.4.2025.pdf)
+
+[Mar 5, 2025.pdf](https://github.com/user-attachments/files/25781036/Mar.5.2025.pdf)
+
+
