@@ -1,2 +1,2 @@
-**Code Documentation:**
+<h2>**Code Documentation:**</h2>
 For each source code file, you should have a brief introductory comment describing its purpose or role within the application or a design pattern, as well as any currently outstanding issues. Provide Javadoc interface documentation for your model classes and their public methods (at least).
