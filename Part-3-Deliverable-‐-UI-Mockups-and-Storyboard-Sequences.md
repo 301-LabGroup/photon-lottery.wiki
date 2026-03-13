@@ -1,1 +1,2 @@
-**User Interface Mockups and Storyboard Sequences:** Update these diagrams as appropriate.
+**User Interface Mockups and Storyboard Sequences:**<br>
+Update these diagrams as appropriate.
