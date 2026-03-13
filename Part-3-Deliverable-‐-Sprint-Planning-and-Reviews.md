@@ -5,4 +5,4 @@ Individual Sprint Planning .pdf files can be accessed here.
 
 [SP - Mar 2-8, 2026.pdf](https://github.com/user-attachments/files/25986406/SP.-.Mar.2-8.2026.pdf)
 
-[SP - Mar 9-15, 2026.pdf](https://github.com/user-attachments/files/25986407/SP.-.Mar.9-15.2026.pdf)
+[SP - Mar 9-15, 2026.pdf](https://github.com/user-attachments/files/25986653/SP.-.Mar.9-15.2026.pdf)
