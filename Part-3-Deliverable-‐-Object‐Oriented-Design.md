@@ -3,4 +3,11 @@ Document your object-oriented design using a UML class diagram (or diagrams), in
 
 [UML.Diagram - Mar.13.2026.pdf](https://github.com/user-attachments/files/25986557/UML.Diagram.-.Mar.13.2026.pdf)
 
-<img width="1904" height="663" alt="image" src="https://github.com/user-attachments/assets/3c3f6aae-e333-4208-9929-29d8255059ee" />
+
+
+# Click on image to open in fullscreen
+
+<a href="https://github.com/user-attachments/assets/98c7a82b-eef9-4ae1-a5b5-a4587bf26f95" target="_blank" rel="noopener noreferrer">
+  <img alt="UML Diagram" src="https://github.com/user-attachments/assets/98c7a82b-eef9-4ae1-a5b5-a4587bf26f95" width="800" />
+</a>
+
