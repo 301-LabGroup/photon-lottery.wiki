@@ -1,0 +1,1 @@
+# Click on image to open in fullscreen
