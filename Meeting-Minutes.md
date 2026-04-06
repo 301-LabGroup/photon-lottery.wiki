@@ -25,3 +25,5 @@ Individual Meeting Minutes .pdf files can be accessed here.
 **April Meeting Notes:**
 
 [April 1, 2026.pdf](https://github.com/user-attachments/files/26492980/April.1.2026.pdf)
+
+[April 5, 2026.pdf](https://github.com/user-attachments/files/26494150/April.5.2026.pdf)
